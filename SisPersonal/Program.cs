@@ -38,9 +38,9 @@ internal class Program
         listaEmpleados[2].Cargo = Personal.Cargos.Especialista;
 
         double totalSueldos = CalcularSalarios(listaEmpleados);
-        Console.WriteLine("Total de sueldos a pagar: " + totalSueldos);
+        Console.WriteLine("Total de sueldos a pagar: $" + totalSueldos);
 
-        MostrarProximoAJubilar();
+        MostrarProximoAJubilar(listaEmpleados);
     }
 
     public static void MostrarProximoAJubilar(Personal[] listaPersonal)
